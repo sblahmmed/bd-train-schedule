@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="বাংলাদেশের ট্রেনের সময়সূচি, রুট ও স্টেশন খুঁজুন। Find Bangladesh train schedules, routes and stations.">
+<title>BD Train Schedule | বাংলাদেশের ট্রেনের সময়সূচি</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">🚆</span><span>BD <b>Train</b><small> SCHEDULE</small></span></a>
+<nav><a href="#search" data-i18n="navSearch">ট্রেন খুঁজুন</a><a href="#all-trains" data-i18n="navTrains">সকল ট্রেন</a><a href="#about" data-i18n="navAbout">আমাদের সম্পর্কে</a></nav>
+<div class="actions"><button id="langBtn" class="lang">EN</button><a class="official" href="https://railway.gov.bd/" target="_blank" rel="noopener" data-i18n="official">রেলওয়ে ওয়েবসাইট ↗</a></div>
+</header>
+<main>
+<section class="hero"><div class="hero-copy"><div class="eyebrow"><span></span><span data-i18n="eyebrow">বাংলাদেশের রেলযাত্রা, এখন আরও সহজ</span></div>
+<h1 data-i18n="headline">আপনার পরবর্তী<br><em>ট্রেন যাত্রা</em> শুরু হোক এখানে।</h1>
+<p data-i18n="subhead">ট্রেনের সময়সূচি, রুট ও স্টেশনের তথ্য—সবকিছু এক জায়গায়, সহজে খুঁজুন।</p>
+<a href="#search" class="primary" data-i18n="heroCta">ট্রেন খুঁজুন <span>→</span></a></div>
+<div class="hero-art"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="train-emoji">🚆</div><div class="floating f1">বাংলাদেশ রেলওয়ে</div><div class="floating f2">Plan your journey</div><div class="track"></div></div></section>
+<section class="stats"><div><strong>৬৪+</strong><span data-i18n="stat1">জেলার সংযোগ</span></div><div><strong>সার্চ</strong><span data-i18n="stat2">ট্রেন ও স্টেশন</span></div><div><strong>২৪/৭</strong><span data-i18n="stat3">তথ্য দেখার সুবিধা</span></div></section>
+<section id="search" class="search-section"><div class="section-head"><div><div class="kicker" data-i18n="kicker">SMART TRAIN FINDER</div><h2 data-i18n="searchTitle">আপনার ট্রেন খুঁজে নিন</h2><p data-i18n="searchDesc">ট্রেনের নাম, নম্বর অথবা গন্তব্য স্টেশন লিখুন।</p></div><span class="pill">✦ Easy Search</span></div>
+<div class="searchbox"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="ট্রেনের নাম, নম্বর বা স্টেশন লিখুন..." aria-label="Search trains"><button id="clearBtn" class="clear" aria-label="Clear">×</button></div>
+<div class="filters"><button class="filter active" data-type="all" data-i18n="all">সব ট্রেন</button><button class="filter" data-type="Intercity" data-i18n="intercity">আন্তঃনগর</button><button class="filter" data-type="Mail" data-i18n="mail">মেইল / এক্সপ্রেস</button><button class="filter" data-type="Commuter" data-i18n="commuter">কমিউটার</button><button class="filter" data-type="Local" data-i18n="local">লোকাল</button></div></section>
+<section id="all-trains" class="results"><div class="results-head"><div><h2 data-i18n="listTitle">ট্রেনের তালিকা</h2><p id="resultCount">ডেমো তথ্য</p></div><select id="sortSelect" aria-label="Sort"><option value="name">নাম অনুযায়ী</option><option value="number">নম্বর অনুযায়ী</option></select></div><div id="trainGrid" class="train-grid"></div><div id="empty" class="empty" hidden>কোনো ট্রেন পাওয়া যায়নি। অন্য নামে খুঁজে দেখুন।</div></section>
+<section class="notice"><div class="notice-icon">ⓘ</div><div><b data-i18n="noticeTitle">তথ্য যাচাই করে নিন</b><p data-i18n="noticeText">এই প্রাথমিক সংস্করণে কয়েকটি উদাহরণ ট্রেন দেখানো হয়েছে। এটি পূর্ণাঙ্গ বা লাইভ সময়সূচি নয়। যাত্রার আগে বাংলাদেশ রেলওয়ের অফিসিয়াল উৎসে সময়, বন্ধের দিন ও ভাড়া যাচাই করুন।</p><a href="https://railway.gov.bd/" target="_blank" rel="noopener">Bangladesh Railway ↗</a></div></section>
+<section id="about" class="about"><div><div class="kicker">ABOUT THIS PROJECT</div><h2 data-i18n="aboutTitle">এক জায়গায় রেলযাত্রার তথ্য</h2></div><p data-i18n="aboutText">BD Train Schedule একটি স্বাধীন তথ্যসেবা উদ্যোগ। আমাদের লক্ষ্য হলো বাংলাদেশের ট্রেন, রুট ও স্টেশনের তথ্য সহজে খুঁজে পাওয়ার সুযোগ তৈরি করা। এটি বাংলাদেশ রেলওয়ের অফিসিয়াল ওয়েবসাইট নয়।</p></section>
+</main><footer><a class="brand" href="#"><span class="brand-icon">🚆</span><span>BD <b>Train</b><small> SCHEDULE</small></span></a><span>© <span id="year"></span> BD Train Schedule · <span data-i18n="footer">স্বাধীন তথ্যসেবা উদ্যোগ</span></span></footer>
+<dialog id="detailDialog"><button class="dialog-close" id="closeDialog">×</button><div id="detailContent"></div></dialog>
+<script src="app.js"></script></body></html>
